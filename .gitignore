@@ -1,0 +1,22 @@
+﻿# Datasets & heavy caches
+processed_data/
+diffusion_processed/
+archive.zip
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+
+# Environment & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db

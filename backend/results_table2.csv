@@ -1,0 +1,4 @@
+Model,Train Accuracy,Test Accuracy,Precision,Recall,F1-Score
+ResNet18 (Pretrained),99.58%,92.63%,0.8938,0.9677,0.9293
+EfficientNet-B0 (Pretrained),99.55%,90.68%,0.8572,0.9763,0.9129
+MobileNetV2 (Pretrained),99.52%,90.75%,0.8663,0.9637,0.9124
